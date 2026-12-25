@@ -1,0 +1,101 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1e293b;
+  background-color: #f8fafc;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.site-header {
+  background-color: #0f172a;
+  color: #f8fafc;
+  padding: 1.25rem 0;
+  margin-bottom: 2rem;
+}
+
+.site-title {
+  margin: 0 0 0.75rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  display: inline-block;
+  padding: 0.4rem 0.85rem;
+  border-radius: 6px;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.menu a:hover,
+.menu a.active {
+  background-color: #1e293b;
+  color: #38bdf8;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 1.9rem;
+  color: #0f172a;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+  color: #0f172a;
+}
+
+.intro {
+  font-size: 1.08rem;
+  color: #334155;
+}
+
+.hero-img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+a {
+  color: #0284c7;
+}
+
+.site-footer {
+  padding: 1.5rem 0 2.5rem;
+  color: #64748b;
+  font-size: 0.9rem;
+  text-align: center;
+}
